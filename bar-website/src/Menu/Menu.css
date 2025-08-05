@@ -1,0 +1,49 @@
+.menu { 
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-combo {
+    display: flex;
+    align-items: center;
+}
+
+.menu-combo-text {
+    color: black;
+    font-weight: bold;
+}
+
+
+.shop-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: black;
+    font-size: 50px;
+    margin:0;
+    transform: translate(-50%,-50%);
+}
+
+.bird-menu {
+    width: 50px;
+    height: 50px;
+}
+
+.u-label {
+    padding-right: 15px;
+}
+
+.reservation-combo {
+    width: 7.5rem;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    color:black;
+}
